@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q3
+
 public class Employee {
     private String name;
     private String staffId;

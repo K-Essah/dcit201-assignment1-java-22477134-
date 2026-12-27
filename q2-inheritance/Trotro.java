@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q2
+
 public class Trotro extends Vehicle {
     private String route;
 

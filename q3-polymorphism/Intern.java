@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q3
+
 public class Intern extends Employee {
     public static final double stipend = 1200.00;
 

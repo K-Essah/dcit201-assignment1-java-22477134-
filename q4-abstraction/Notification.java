@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q4
+
 public abstract class Notification {
     private final String recipient;
     private final String message;

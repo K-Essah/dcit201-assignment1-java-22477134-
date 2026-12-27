@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q3
+
 public class HourlyEmployee extends Employee{
     private double hourlyRate;
     private double hoursWorked;

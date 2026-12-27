@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q2
+
 public class VehicleTest {
     public static void main(String [] args) {
         Vehicle[] vehicle = new Vehicle[4];

@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q1
+
 public class walletTest{
     public static void main( String[] args) {
         MomoWallet wallet1 = new MomoWallet("Yaw Frimpong", "0245157572", "8462");

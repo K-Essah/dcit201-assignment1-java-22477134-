@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q2
+
 public class Taxi extends Vehicle {
     private boolean airConditioned;
 

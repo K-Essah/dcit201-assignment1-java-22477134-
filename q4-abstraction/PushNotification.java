@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q4
+
 public class PushNotification extends Notification{
     public PushNotification(String recipient, String message) {
         super(recipient, message);

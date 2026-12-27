@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q1
+
 public class MomoWallet {
     private String ownerName;
     private final String phoneNumber;

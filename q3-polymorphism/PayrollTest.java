@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q3
+
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = new Employee[4];

@@ -1,3 +1,6 @@
+//Kwabena Apea Essah - 22477134
+//Q3
+
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0;
